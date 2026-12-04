@@ -331,6 +331,7 @@
 
 ## JavaScript 
 
+- [agmmnn/desktop-feel](https://github.com/agmmnn/desktop-feel) - 🧑‍🍳 Agent skills that make Electron and Tauri apps stop feeling like websites.
 - [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) - 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [marclou/mailcheap](https://github.com/marclou/mailcheap) - Newsletters where you pay for the emails you send, not for dormant subscribers, at a fraction of the price of beehiiv and the like. Open source: self-host it, or use mailcheap.ai.
@@ -1001,6 +1002,7 @@
 
 ## Shell 
 
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlin
 - [agmmnn/devpurge](https://github.com/agmmnn/devpurge) - 🧹 Reclaim gigabytes of macOS dev & AI junk in seconds — zero-dependency CLI for Bun, npm, uv, Claude, Cursor, Homebrew, Docker & git worktrees.
 - [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) - Claude Code skill to support Android app's reverse engineering
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) - Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
@@ -1051,13 +1053,14 @@
 
 ## TypeScript 
 
+- [kevintngo/last-lantern](https://github.com/kevintngo/last-lantern) - 
 - [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) - An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 - [kevintngo/procedural-rpg](https://github.com/kevintngo/procedural-rpg) - 
 - [Effect-TS/ui](https://github.com/Effect-TS/ui) - 
 - [agmmnn/viraliz](https://github.com/agmmnn/viraliz) - Agentic TikTok slideshow studio with beat-sync, an iPhone preview and an MCP server.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines) - Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.
 - [0xpratzyy/subtle](https://github.com/0xpratzyy/subtle) - Local animated captions and beat-synced lyric videos. 26 styles for Codex, Claude Code and the command line.
-- [shadcn-labs/pin-ui](https://github.com/shadcn-labs/pin-ui) - 
+- [shadcn-labs/pin-ui](https://github.com/shadcn-labs/pin-ui) - UI components that are unique, built on React. 100% Free, Zero config, one command setup.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) - Keep your coding agent up to date with the latest web best practices
 - [vercel-labs/ui](https://github.com/vercel-labs/ui) - A library of behaviors for agents to build and drive the next generation of user interfaces.
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
