@@ -333,6 +333,7 @@
 
 ## JavaScript 
 
+- [inspicado/skills](https://github.com/inspicado/skills) - Agent skills for product design research with the Inspicado MCP
 - [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) - Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.
 - [agmmnn/desktop-feel](https://github.com/agmmnn/desktop-feel) - 🧑‍🍳 Agent skills that make Electron and Tauri apps stop feeling like websites.
 - [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) - 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
