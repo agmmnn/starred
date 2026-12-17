@@ -863,6 +863,7 @@
 
 ## Rust 
 
+- [crmne/spotifast](https://github.com/crmne/spotifast) - Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.
 - [patryk-ku/spek-rs](https://github.com/patryk-ku/spek-rs) - Acoustic spectrum analyser. Spek alternative written in Rust.
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [zed-industries/gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
@@ -1064,7 +1065,7 @@
 
 - [mdanassaif/Inkfolk](https://github.com/mdanassaif/Inkfolk) - 242,049,024 estimated trait combinations. Free avatars for your apps.
 - [kevintngo/last-lantern](https://github.com/kevintngo/last-lantern) - 
-- [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) - An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
+- [made-in-common/img-auto-parallax](https://github.com/made-in-common/img-auto-parallax) - An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.
 - [kevintngo/procedural-rpg](https://github.com/kevintngo/procedural-rpg) - 
 - [Effect-TS/ui](https://github.com/Effect-TS/ui) - 
 - [agmmnn/viraliz](https://github.com/agmmnn/viraliz) - Agentic TikTok slideshow studio with beat-sync, an iPhone preview and an MCP server.
