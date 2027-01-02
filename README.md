@@ -69,6 +69,7 @@
 
 ## C 
 
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [daijro/camoucat](https://github.com/daijro/camoucat) - 🐱 Anti-detect browser based on Mozilla's Firefox
 - [karpathy/llama2.c](https://github.com/karpathy/llama2.c) - Inference Llama 2 in one file of pure C
@@ -1016,7 +1017,7 @@
 
 ## Shell 
 
-- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlin
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 149 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlin
 - [agmmnn/devpurge](https://github.com/agmmnn/devpurge) - 🧹 Reclaim gigabytes of macOS dev & AI junk in seconds — zero-dependency CLI for Bun, npm, uv, Claude, Cursor, Homebrew, Docker & git worktrees.
 - [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) - Claude Code skill to support Android app's reverse engineering
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) - Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
@@ -1068,6 +1069,7 @@
 
 ## TypeScript 
 
+- [AnaArsonist/ruido](https://github.com/AnaArsonist/ruido) - A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies.
 - [augenthere/Rea-Android](https://github.com/augenthere/Rea-Android) - REA Android Ultimate — Reverse Engineer Anything — All-in-one reverse engineering kit for Android. Ghidra + rizin + JADX + MCP server. Fully offline, 200+ tools.
 - [mdanassaif/Inkfolk](https://github.com/mdanassaif/Inkfolk) - 242,049,024 estimated trait combinations. Free avatars for your apps.
 - [kevintngo/last-lantern](https://github.com/kevintngo/last-lantern) - 
